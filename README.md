@@ -29,3 +29,4 @@ Telecom operators need to expand networks efficiently by answering:
 ---
 
 ## 🏗️ Architecture
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/fc85d3c2-c8ad-492c-a486-2ef55ca3f2bb" />
